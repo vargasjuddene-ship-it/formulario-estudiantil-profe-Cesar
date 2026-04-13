@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Registro de Estudiante</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #eaeaea;
+        }
+
+        form {
+            background-color: white;
+            width: 350px;
+            margin: 40px auto;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 8px gray;
+        }
+
+        h2 {
+            text-align: center;
+            color: #333;
+        }
+
+        p {
+            margin-bottom: 12px;
+        }
+
+        label {
+            font-weight: bold;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 7px;
+            margin-top: 5px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+
+        button {
+            padding: 8px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button[type="submit"] {
+            background-color: #4CAF50;
+            color: white;
+        }
+
+        button[type="reset"] {
+            background-color: #f44336;
+            color: white;
+        }
+    </style>
+
+</head>
+
+<body>
+
+<form action="gracias.html" method="post">
+
+    <h2>Registro de Estudiante</h2>
+
+    <p>
+        <label for="nombre">Nombre Completo:</label><br>
+        <input type="text" id="nombre" name="nombre" placeholder="Ej. Juan Pérez" required>
+    </p>
+
+    <p>
+        <label for="correo">Correo Electrónico:</label><br>
+        <input type="email" id="correo" name="correo" placeholder="ejemplo@gmail.com" required>
+    </p>
+
+    <p>
+        <label for="telefono">Teléfono:</label><br>
+        <input type="tel" id="telefono" name="telefono" placeholder="Ej. 8888-8888">
+    </p>
+
+    <p>
+        <label for="fecha">Fecha de Nacimiento:</label><br>
+        <input type="date" id="fecha" name="fecha">
+    </p>
+
+    <p>
+        <label for="genero">Género:</label><br>
+        <select id="genero" name="genero">
+            <option value="">Seleccione una opción</option>
+            <option value="masculino">Masculino</option>
+            <option value="femenino">Femenino</option>
+        </select>
+    </p>
+
+    <p>
+        <label for="comentarios">Comentarios:</label><br>
+        <textarea id="comentarios" name="comentarios" rows="4" cols="30"></textarea>
+    </p>
+
+    <p>
+        <button type="submit">Enviar</button>
+        <button type="reset">Limpiar</button>
+    </p>
+
+</form>
+
+</body>
+</html>
